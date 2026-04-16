@@ -1,0 +1,560 @@
+ -- Copyright (C) 1991-2009 Altera Corporation
+ -- Your use of Altera Corporation's design tools, logic functions 
+ -- and other software and tools, and its AMPP partner logic 
+ -- functions, and any output files from any of the foregoing 
+ -- (including device programming or simulation files), and any 
+ -- associated documentation or information are expressly subject 
+ -- to the terms and conditions of the Altera Program License 
+ -- Subscription Agreement, Altera MegaCore Function License 
+ -- Agreement, or other applicable license agreement, including, 
+ -- without limitation, that your use is for the sole purpose of 
+ -- programming logic devices manufactured by Altera and sold by 
+ -- Altera or its authorized distributors.  Please refer to the 
+ -- applicable agreement for further details.
+ -- 
+ -- This is a Quartus II output file. It is for reporting purposes only, and is
+ -- not intended for use as a Quartus II input file. This file cannot be used
+ -- to make Quartus II pin assignments - for instructions on how to make pin
+ -- assignments, please see Quartus II help.
+ ---------------------------------------------------------------------------------
+
+
+
+ ---------------------------------------------------------------------------------
+ -- NC            : No Connect. This pin has no internal connection to the device.
+ -- DNU           : Do Not Use. This pin MUST NOT be connected.
+ -- VCCINT        : Dedicated power pin, which MUST be connected to VCC  (1.2V).
+ -- VCCIO         : Dedicated power pin, which MUST be connected to VCC
+ --                 of its bank.
+ --					Bank 1:		3.3V
+ --					Bank 2:		3.3V
+ --					Bank 3:		3.3V
+ --					Bank 4:		3.3V
+ --					Bank 5:		3.3V
+ --					Bank 6:		3.3V
+ --					Bank 7:		3.3V
+ --					Bank 8:		3.3V
+ --					Bank 9:		3.3V
+ --					Bank 10:	3.3V
+ -- GND           : Dedicated ground pin. Dedicated GND pins MUST be connected to GND.
+ --					It can also be used to report unused dedicated pins. The connection
+ --					on the board for unused dedicated pins depends on whether this will
+ --					be used in a future design. One example is device migration. When
+ --					using device migration, refer to the device pin-tables. If it is a
+ --					GND pin in the pin table or if it will not be used in a future design
+ --					for another purpose the it MUST be connected to GND. If it is an unused
+ --					dedicated pin, then it can be connected to a valid signal on the board
+ --					(low, high, or toggling) if that signal is required for a different
+ --					revision of the design.
+ -- GND+          : Unused input pin. It can also be used to report unused dual-purpose pins.
+ --					This pin should be connected to GND. It may also be connected  to a
+ --					valid signal  on the board  (low, high, or toggling)  if that signal
+ --					is required for a different revision of the design.
+ -- GND*          : Unused  I/O  pin.   For transceiver I/O banks (Bank 13, 14, 15, 16 and 17),
+ --           	    connect each pin marked GND* either individually through a 10k Ohm resistor
+ --           	    to GND or tie all pins together and connect through a single 10k Ohm resistor
+ --           	    to GND.
+ --           	    For non-transceiver I/O banks, connect each pin marked GND* directly to GND
+ --           	    or leave it unconnected.
+ -- RESERVED      : Unused I/O pin, which MUST be left unconnected.
+ -- RESERVED_INPUT    : Pin is tri-stated and should be connected to the board.
+ -- RESERVED_INPUT_WITH_WEAK_PULLUP    : Pin is tri-stated with internal weak pull-up resistor.
+ -- RESERVED_INPUT_WITH_BUS_HOLD       : Pin is tri-stated with bus-hold circuitry.
+ -- RESERVED_OUTPUT_DRIVEN_HIGH        : Pin is output driven high.
+ ---------------------------------------------------------------------------------
+
+
+
+ ---------------------------------------------------------------------------------
+ -- Pin directions (input, output or bidir) are based on device operating in user mode.
+ ---------------------------------------------------------------------------------
+
+Quartus II Version 9.1 Build 222 10/21/2009 SJ Web Edition
+CHIP  "cash_memory"  ASSIGNED TO AN: EP2S15F484C3
+
+Pin Name/Usage               : Location  : Dir.   : I/O Standard      : Voltage : I/O Bank  : User Assignment
+-------------------------------------------------------------------------------------------------------------
+GND                          : A1        : gnd    :                   :         :           :                
+TEMPDIODEp                   : A2        :        :                   :         :           :                
+VCCIO4                       : A3        : power  :                   : 3.3V    : 4         :                
+MSEL3                        : A4        :        :                   :         : 4         :                
+curr_tag1[2]                 : A5        : output : 3.3-V LVTTL       :         : 4         : N              
+byte73[0]                    : A6        : output : 3.3-V LVTTL       :         : 4         : N              
+byte60[3]                    : A7        : output : 3.3-V LVTTL       :         : 4         : N              
+addr_bus[7]                  : A8        : output : 3.3-V LVTTL       :         : 4         : N              
+GND                          : A9        : gnd    :                   :         :           :                
+byte33[5]                    : A10       : output : 3.3-V LVTTL       :         : 9         : N              
+VCCIO4                       : A11       : power  :                   : 3.3V    : 4         :                
+VCCIO3                       : A12       : power  :                   : 3.3V    : 3         :                
+data_to_cashe[2]             : A13       : output : 3.3-V LVTTL       :         : 3         : N              
+GND                          : A14       : gnd    :                   :         :           :                
+byte50[1]                    : A15       : output : 3.3-V LVTTL       :         : 3         : N              
+byte71[1]                    : A16       : output : 3.3-V LVTTL       :         : 3         : N              
+curr_tag5[2]                 : A17       : output : 3.3-V LVTTL       :         : 3         : N              
+byte72[0]                    : A18       : output : 3.3-V LVTTL       :         : 3         : N              
+byte03[3]                    : A19       : output : 3.3-V LVTTL       :         : 3         : N              
+VCCIO3                       : A20       : power  :                   : 3.3V    : 3         :                
+nCE                          : A21       :        :                   :         : 3         :                
+GND                          : A22       : gnd    :                   :         :           :                
+VCCIO6                       : AA1       : power  :                   : 3.3V    : 6         :                
+GND                          : AA2       : gnd    :                   :         :           :                
+nCEO                         : AA3       :        :                   :         : 7         :                
+GND*                         : AA4       :        :                   :         : 7         :                
+byte21[5]                    : AA5       : output : 3.3-V LVTTL       :         : 7         : N              
+byte32[0]                    : AA6       : output : 3.3-V LVTTL       :         : 7         : N              
+DCa[3]                       : AA7       : output : 3.3-V LVTTL       :         : 7         : N              
+cash_write                   : AA8       : output : 3.3-V LVTTL       :         : 7         : N              
+byte23[5]                    : AA9       : output : 3.3-V LVTTL       :         : 10        : N              
+byte70[3]                    : AA10      : output : 3.3-V LVTTL       :         : 10        : N              
+byte50[4]                    : AA11      : output : 3.3-V LVTTL       :         : 7         : N              
+byte63[1]                    : AA12      : output : 3.3-V LVTTL       :         : 8         : N              
+set[0]                       : AA13      : output : 3.3-V LVTTL       :         : 8         : N              
+VREFB8                       : AA14      : power  :                   :         : 8         :                
+byte51[5]                    : AA15      : output : 3.3-V LVTTL       :         : 8         : N              
+byte13[3]                    : AA16      : output : 3.3-V LVTTL       :         : 8         : N              
+curr_tag7[3]                 : AA17      : output : 3.3-V LVTTL       :         : 8         : N              
+byte33[0]                    : AA18      : output : 3.3-V LVTTL       :         : 8         : N              
+TCK                          : AA19      : input  :                   :         : 8         :                
+TMS                          : AA20      : input  :                   :         : 8         :                
+GND                          : AA21      : gnd    :                   :         :           :                
+VCCIO1                       : AA22      : power  :                   : 3.3V    : 1         :                
+GND                          : AB1       : gnd    :                   :         :           :                
+nIO_PULLUP                   : AB2       :        :                   :         : 7         :                
+VCCIO7                       : AB3       : power  :                   : 3.3V    : 7         :                
+GND                          : AB4       : gnd    :                   :         :           :                
+address[4]                   : AB5       : input  : 3.3-V LVTTL       :         : 7         : N              
+byte50[2]                    : AB6       : output : 3.3-V LVTTL       :         : 7         : N              
+byte30[5]                    : AB7       : output : 3.3-V LVTTL       :         : 7         : N              
+curr_tag3[1]                 : AB8       : output : 3.3-V LVTTL       :         : 7         : N              
+GND                          : AB9       : gnd    :                   :         :           :                
+byte20[0]                    : AB10      : output : 3.3-V LVTTL       :         : 10        : N              
+VCCIO7                       : AB11      : power  :                   : 3.3V    : 7         :                
+VCCIO8                       : AB12      : power  :                   : 3.3V    : 8         :                
+byte13[5]                    : AB13      : output : 3.3-V LVTTL       :         : 8         : N              
+GND                          : AB14      : gnd    :                   :         :           :                
+byte52[2]                    : AB15      : output : 3.3-V LVTTL       :         : 8         : N              
+curr_tag4[2]                 : AB16      : output : 3.3-V LVTTL       :         : 8         : N              
+curr_tag0[3]                 : AB17      : output : 3.3-V LVTTL       :         : 8         : N              
+byte40[2]                    : AB18      : output : 3.3-V LVTTL       :         : 8         : N              
+TRST                         : AB19      : input  :                   :         : 8         :                
+VCCIO8                       : AB20      : power  :                   : 3.3V    : 8         :                
+TDI                          : AB21      : input  :                   :         : 8         :                
+GND                          : AB22      : gnd    :                   :         :           :                
+VCCIO5                       : B1        : power  :                   : 3.3V    : 5         :                
+GND                          : B2        : gnd    :                   :         :           :                
+TDO                          : B3        : output :                   :         : 4         :                
+MSEL2                        : B4        :        :                   :         : 4         :                
+byte13[4]                    : B5        : output : 3.3-V LVTTL       :         : 4         : N              
+DCa[14]                      : B6        : output : 3.3-V LVTTL       :         : 4         : N              
+read                         : B7        : input  : 3.3-V LVTTL       :         : 4         : N              
+data_to_cashe[5]             : B8        : output : 3.3-V LVTTL       :         : 4         : N              
+curr_tag1[1]                 : B9        : output : 3.3-V LVTTL       :         : 9         : N              
+byte31[1]                    : B10       : output : 3.3-V LVTTL       :         : 9         : N              
+byte52[3]                    : B11       : output : 3.3-V LVTTL       :         : 4         : N              
+byte10[4]                    : B12       : output : 3.3-V LVTTL       :         : 4         : N              
+byte72[1]                    : B13       : output : 3.3-V LVTTL       :         : 3         : N              
+VREFB3                       : B14       : power  :                   :         : 3         :                
+byte63[0]                    : B15       : output : 3.3-V LVTTL       :         : 3         : N              
+byte71[5]                    : B16       : output : 3.3-V LVTTL       :         : 3         : N              
+byte51[1]                    : B17       : output : 3.3-V LVTTL       :         : 3         : N              
+byte71[3]                    : B18       : output : 3.3-V LVTTL       :         : 3         : N              
+GND*                         : B19       :        :                   :         : 3         :                
+nSTATUS                      : B20       :        :                   :         : 3         :                
+GND                          : B21       : gnd    :                   :         :           :                
+VCCIO2                       : B22       : power  :                   : 3.3V    : 2         :                
+byte02[4]                    : C1        : output : 3.3-V LVTTL       :         : 5         : N              
+GND*                         : C2        :        :                   :         : 5         :                
+TEMPDIODEn                   : C3        :        :                   :         :           :                
+byte31[3]                    : C4        : output : 3.3-V LVTTL       :         : 4         : N              
+DCa[7]                       : C5        : output : 3.3-V LVTTL       :         : 4         : N              
+byte23[4]                    : C6        : output : 3.3-V LVTTL       :         : 4         : N              
+byte11[0]                    : C7        : output : 3.3-V LVTTL       :         : 4         : N              
+cash_read                    : C8        : output : 3.3-V LVTTL       :         : 4         : N              
+byte00[0]                    : C9        : output : 3.3-V LVTTL       :         : 9         : N              
+byte10[0]                    : C10       : output : 3.3-V LVTTL       :         : 9         : N              
+byte73[2]                    : C11       : output : 3.3-V LVTTL       :         : 4         : N              
+addr_bus[1]                  : C12       : output : 3.3-V LVTTL       :         : 4         : N              
+HIT                          : C13       : output : 3.3-V LVTTL       :         : 3         : N              
+byte01[4]                    : C14       : output : 3.3-V LVTTL       :         : 3         : N              
+byte32[5]                    : C15       : output : 3.3-V LVTTL       :         : 3         : N              
+byte03[5]                    : C16       : output : 3.3-V LVTTL       :         : 3         : N              
+byte10[3]                    : C17       : output : 3.3-V LVTTL       :         : 3         : N              
+byte61[0]                    : C18       : output : 3.3-V LVTTL       :         : 3         : N              
+addr_bus[4]                  : C19       : output : 3.3-V LVTTL       :         : 3         : N              
+CONF_DONE                    : C20       :        :                   :         : 3         :                
+GND*                         : C21       :        :                   :         : 2         :                
+conf_bit2                    : C22       : output : 3.3-V LVTTL       :         : 2         : N              
+byte70[0]                    : D1        : output : 3.3-V LVTTL       :         : 5         : N              
+byte63[5]                    : D2        : output : 3.3-V LVTTL       :         : 5         : N              
+GND*                         : D3        :        :                   :         : 4         :                
+MSEL1                        : D4        :        :                   :         : 4         :                
+GND*                         : D5        :        :                   :         : 4         :                
+byte21[1]                    : D6        : output : 3.3-V LVTTL       :         : 4         : N              
+VREFB4                       : D7        : power  :                   :         : 4         :                
+byte30[2]                    : D8        : output : 3.3-V LVTTL       :         : 4         : N              
+VREFB4                       : D9        : power  :                   :         : 4         :                
+offset[1]                    : D10       : output : 3.3-V LVTTL       :         : 9         : N              
+byte61[1]                    : D11       : output : 3.3-V LVTTL       :         : 3         : N              
+byte00[3]                    : D12       : output : 3.3-V LVTTL       :         : 3         : N              
+byte70[5]                    : D13       : output : 3.3-V LVTTL       :         : 3         : N              
+byte50[0]                    : D14       : output : 3.3-V LVTTL       :         : 3         : N              
+byte11[1]                    : D15       : output : 3.3-V LVTTL       :         : 3         : N              
+VREFB3                       : D16       : power  :                   :         : 3         :                
+GND*                         : D17       :        :                   :         : 3         :                
+GND*                         : D18       :        :                   :         : 3         :                
+DCLK                         : D19       :        :                   :         : 3         :                
+byte30[4]                    : D20       : output : 3.3-V LVTTL       :         : 3         : N              
+GND*                         : D21       :        :                   :         : 2         :                
+byte73[1]                    : D22       : output : 3.3-V LVTTL       :         : 2         : N              
+byte53[3]                    : E1        : output : 3.3-V LVTTL       :         : 5         : N              
+byte12[5]                    : E2        : output : 3.3-V LVTTL       :         : 5         : N              
+conf_bit5                    : E3        : output : 3.3-V LVTTL       :         : 5         : N              
+GND*                         : E4        :        :                   :         : 5         :                
+MSEL0                        : E5        :        :                   :         : 4         :                
+GND*                         : E6        :        :                   :         : 4         :                
+byte31[5]                    : E7        : output : 3.3-V LVTTL       :         : 4         : N              
+byte33[1]                    : E8        : output : 3.3-V LVTTL       :         : 4         : N              
+byte22[5]                    : E9        : output : 3.3-V LVTTL       :         : 4         : N              
+address[1]                   : E10       : input  : 3.3-V LVTTL       :         : 4         : N              
+curr_tag4[1]                 : E11       : output : 3.3-V LVTTL       :         : 3         : N              
+data[4]                      : E12       : output : 3.3-V LVTTL       :         : 3         : N              
+~DATA0~ / RESERVED_INPUT     : E13       : input  : 3.3-V LVTTL       :         : 3         : N              
+DCa[11]                      : E14       : output : 3.3-V LVTTL       :         : 3         : N              
+byte11[2]                    : E15       : output : 3.3-V LVTTL       :         : 3         : N              
+GND*                         : E16       :        :                   :         : 3         :                
+GND*                         : E17       :        :                   :         : 3         :                
+byte40[5]                    : E18       : output : 3.3-V LVTTL       :         : 3         : N              
+conf_bit0                    : E19       : output : 3.3-V LVTTL       :         : 2         : N              
+data_to_cashe[0]             : E20       : output : 3.3-V LVTTL       :         : 2         : N              
+address[8]                   : E21       : input  : 3.3-V LVTTL       :         : 2         : N              
+GND*                         : E22       :        :                   :         : 2         :                
+byte42[2]                    : F1        : output : 3.3-V LVTTL       :         : 5         : N              
+byte11[4]                    : F2        : output : 3.3-V LVTTL       :         : 5         : N              
+VREFB5                       : F3        : power  :                   :         : 5         :                
+conf_bit4                    : F4        : output : 3.3-V LVTTL       :         : 5         : N              
+byte63[2]                    : F5        : output : 3.3-V LVTTL       :         : 5         : N              
+byte22[0]                    : F6        : output : 3.3-V LVTTL       :         : 4         : N              
+curr_tag2[0]                 : F7        : output : 3.3-V LVTTL       :         : 4         : N              
+DCa[10]                      : F8        : output : 3.3-V LVTTL       :         : 4         : N              
+byte21[3]                    : F9        : output : 3.3-V LVTTL       :         : 4         : N              
+GNDA_PLL5                    : F10       : gnd    :                   :         :           :                
+GNDA_PLL5                    : F11       : gnd    :                   :         :           :                
+VCCA_PLL5                    : F12       : power  :                   : 1.2V    :           :                
+byte03[4]                    : F13       : output : 3.3-V LVTTL       :         : 3         : N              
+byte20[2]                    : F14       : output : 3.3-V LVTTL       :         : 3         : N              
+byte60[5]                    : F15       : output : 3.3-V LVTTL       :         : 3         : N              
+data[1]                      : F16       : output : 3.3-V LVTTL       :         : 3         : N              
+byte72[3]                    : F17       : output : 3.3-V LVTTL       :         : 3         : N              
+VREFB2                       : F18       : power  :                   :         : 2         :                
+byte10[5]                    : F19       : output : 3.3-V LVTTL       :         : 2         : N              
+curr_tag5[3]                 : F20       : output : 3.3-V LVTTL       :         : 2         : N              
+DCa[12]                      : F21       : output : 3.3-V LVTTL       :         : 2         : N              
+byte70[1]                    : F22       : output : 3.3-V LVTTL       :         : 2         : N              
+write_data[1]                : G1        : input  : 3.3-V LVTTL       :         : 5         : N              
+byte21[0]                    : G2        : output : 3.3-V LVTTL       :         : 5         : N              
+curr_tag2[1]                 : G3        : output : 3.3-V LVTTL       :         : 5         : N              
+data[3]                      : G4        : output : 3.3-V LVTTL       :         : 5         : N              
+data[5]                      : G5        : output : 3.3-V LVTTL       :         : 5         : N              
+DCa[6]                       : G6        : output : 3.3-V LVTTL       :         : 5         : N              
+byte33[2]                    : G7        : output : 3.3-V LVTTL       :         : 4         : N              
+byte31[0]                    : G8        : output : 3.3-V LVTTL       :         : 4         : N              
+byte43[0]                    : G9        : output : 3.3-V LVTTL       :         : 4         : N              
+VCC_PLL5_OUT                 : G10       : power  :                   : 3.3V    : 9         :                
+VCCD_PLL5                    : G11       : power  :                   : 1.2V    :           :                
+data_to_cashe[4]             : G12       : output : 3.3-V LVTTL       :         : 3         : N              
+byte22[4]                    : G13       : output : 3.3-V LVTTL       :         : 3         : N              
+curr_tag0[2]                 : G14       : output : 3.3-V LVTTL       :         : 3         : N              
+set[2]                       : G15       : output : 3.3-V LVTTL       :         : 3         : N              
+GND*                         : G16       :        :                   :         : 3         :                
+GND*                         : G17       :        :                   :         : 2         :                
+GND*                         : G18       :        :                   :         : 2         :                
+addr_bus[6]                  : G19       : output : 3.3-V LVTTL       :         : 2         : N              
+GND*                         : G20       :        :                   :         : 2         :                
+byte62[0]                    : G21       : output : 3.3-V LVTTL       :         : 2         : N              
+data_to_cashe[3]             : G22       : output : 3.3-V LVTTL       :         : 2         : N              
+byte01[3]                    : H1        : output : 3.3-V LVTTL       :         : 5         : N              
+DCa[0]                       : H2        : output : 3.3-V LVTTL       :         : 5         : N              
+byte02[3]                    : H3        : output : 3.3-V LVTTL       :         : 5         : N              
+byte00[4]                    : H4        : output : 3.3-V LVTTL       :         : 5         : N              
+byte42[5]                    : H5        : output : 3.3-V LVTTL       :         : 5         : N              
+byte42[4]                    : H6        : output : 3.3-V LVTTL       :         : 5         : N              
+GND*                         : H7        :        :                   :         : 4         :                
+VCCINT                       : H8        : power  :                   : 1.2V    :           :                
+byte22[3]                    : H9        : output : 3.3-V LVTTL       :         : 4         : N              
+VCCPD4                       : H10       : power  :                   : 3.3V    : 4         :                
+byte52[0]                    : H11       : output : 3.3-V LVTTL       :         : 3         : N              
+byte13[1]                    : H12       : output : 3.3-V LVTTL       :         : 3         : N              
+VCCPD3                       : H13       : power  :                   : 3.3V    : 3         :                
+byte13[2]                    : H14       : output : 3.3-V LVTTL       :         : 3         : N              
+GND                          : H15       : gnd    :                   :         :           :                
+byte62[3]                    : H16       : output : 3.3-V LVTTL       :         : 3         : N              
+byte23[0]                    : H17       : output : 3.3-V LVTTL       :         : 2         : N              
+DCa[5]                       : H18       : output : 3.3-V LVTTL       :         : 2         : N              
+curr_tag6[3]                 : H19       : output : 3.3-V LVTTL       :         : 2         : N              
+byte53[1]                    : H20       : output : 3.3-V LVTTL       :         : 2         : N              
+DCa[8]                       : H21       : output : 3.3-V LVTTL       :         : 2         : N              
+DCa[9]                       : H22       : output : 3.3-V LVTTL       :         : 2         : N              
+GND                          : J1        : gnd    :                   :         :           :                
+byte53[0]                    : J2        : output : 3.3-V LVTTL       :         : 5         : N              
+byte03[1]                    : J3        : output : 3.3-V LVTTL       :         : 5         : N              
+VREFB5                       : J4        : power  :                   :         : 5         :                
+byte43[3]                    : J5        : output : 3.3-V LVTTL       :         : 5         : N              
+byte62[1]                    : J6        : output : 3.3-V LVTTL       :         : 5         : N              
+byte30[0]                    : J7        : output : 3.3-V LVTTL       :         : 5         : N              
+write_data[0]                : J8        : input  : 3.3-V LVTTL       :         : 5         : N              
+VCCINT                       : J9        : power  :                   : 1.2V    :           :                
+GND                          : J10       : gnd    :                   :         :           :                
+VCCINT                       : J11       : power  :                   : 1.2V    :           :                
+GND                          : J12       : gnd    :                   :         :           :                
+VCCINT                       : J13       : power  :                   : 1.2V    :           :                
+GND                          : J14       : gnd    :                   :         :           :                
+byte11[5]                    : J15       : output : 3.3-V LVTTL       :         : 3         : N              
+write_data[5]                : J16       : input  : 3.3-V LVTTL       :         : 2         : N              
+curr_tag4[3]                 : J17       : output : 3.3-V LVTTL       :         : 2         : N              
+DCa[15]                      : J18       : output : 3.3-V LVTTL       :         : 2         : N              
+address[6]                   : J19       : input  : 3.3-V LVTTL       :         : 2         : N              
+curr_tag6[0]                 : J20       : output : 3.3-V LVTTL       :         : 2         : N              
+byte72[2]                    : J21       : output : 3.3-V LVTTL       :         : 2         : N              
+GND                          : J22       : gnd    :                   :         :           :                
+byte00[2]                    : K1        : output : 3.3-V LVTTL       :         : 5         : N              
+byte20[4]                    : K2        : output : 3.3-V LVTTL       :         : 5         : N              
+byte03[2]                    : K3        : output : 3.3-V LVTTL       :         : 5         : N              
+byte51[2]                    : K4        : output : 3.3-V LVTTL       :         : 5         : N              
+byte71[0]                    : K5        : output : 3.3-V LVTTL       :         : 5         : N              
+byte41[1]                    : K6        : output : 3.3-V LVTTL       :         : 5         : N              
+byte41[4]                    : K7        : output : 3.3-V LVTTL       :         : 5         : N              
+byte52[4]                    : K8        : output : 3.3-V LVTTL       :         : 5         : N              
+GND                          : K9        : gnd    :                   :         :           :                
+VCCINT                       : K10       : power  :                   : 1.2V    :           :                
+GND                          : K11       : gnd    :                   :         :           :                
+VCCINT                       : K12       : power  :                   : 1.2V    :           :                
+GND                          : K13       : gnd    :                   :         :           :                
+VCCPD2                       : K14       : power  :                   : 3.3V    : 2         :                
+write_data[2]                : K15       : input  : 3.3-V LVTTL       :         : 2         : N              
+curr_tag1[0]                 : K16       : output : 3.3-V LVTTL       :         : 2         : N              
+byte41[0]                    : K17       : output : 3.3-V LVTTL       :         : 2         : N              
+addr_bus[5]                  : K18       : output : 3.3-V LVTTL       :         : 2         : N              
+byte30[3]                    : K19       : output : 3.3-V LVTTL       :         : 2         : N              
+byte21[4]                    : K20       : output : 3.3-V LVTTL       :         : 2         : N              
+byte01[2]                    : K21       : output : 3.3-V LVTTL       :         : 2         : N              
+data_to_cashe[1]             : K22       : output : 3.3-V LVTTL       :         : 2         : N              
+VCCIO5                       : L1        : power  :                   : 3.3V    : 5         :                
+byte50[3]                    : L2        : output : 3.3-V LVTTL       :         : 5         : N              
+byte60[1]                    : L3        : output : 3.3-V LVTTL       :         : 5         : N              
+GNDA_PLL4                    : L4        : gnd    :                   :         :           :                
+GNDA_PLL4                    : L5        : gnd    :                   :         :           :                
+VCCD_PLL4                    : L6        : power  :                   : 1.2V    :           :                
+byte01[1]                    : L7        : output : 3.3-V LVTTL       :         : 5         : N              
+byte40[4]                    : L8        : output : 3.3-V LVTTL       :         : 5         : N              
+VCCPD5                       : L9        : power  :                   : 3.3V    : 5         :                
+GND                          : L10       : gnd    :                   :         :           :                
+VCCINT                       : L11       : power  :                   : 1.2V    :           :                
+GND                          : L12       : gnd    :                   :         :           :                
+VCCINT                       : L13       : power  :                   : 1.2V    :           :                
+GND                          : L14       : gnd    :                   :         :           :                
+byte71[2]                    : L15       : output : 3.3-V LVTTL       :         : 2         : N              
+curr_tag3[3]                 : L16       : output : 3.3-V LVTTL       :         : 2         : N              
+GNDA_PLL1                    : L17       : gnd    :                   :         :           :                
+GNDA_PLL1                    : L18       : gnd    :                   :         :           :                
+VREFB2                       : L19       : power  :                   :         : 2         :                
+write_data[4]                : L20       : input  : 3.3-V LVTTL       :         : 2         : N              
+byte20[3]                    : L21       : output : 3.3-V LVTTL       :         : 2         : N              
+VCCIO2                       : L22       : power  :                   : 3.3V    : 2         :                
+VCCIO6                       : M1        : power  :                   : 3.3V    : 6         :                
+write                        : M2        : input  : 3.3-V LVTTL       :         : 5         : N              
+address[5]                   : M3        : input  : 3.3-V LVTTL       :         : 5         : N              
+VCCA_PLL3                    : M4        : power  :                   : 1.2V    :           :                
+VCCD_PLL3                    : M5        : power  :                   : 1.2V    :           :                
+VCCA_PLL4                    : M6        : power  :                   : 1.2V    :           :                
+GND                          : M7        : gnd    :                   :         :           :                
+VCCINT                       : M8        : power  :                   : 1.2V    :           :                
+GND                          : M9        : gnd    :                   :         :           :                
+VCCINT                       : M10       : power  :                   : 1.2V    :           :                
+GND                          : M11       : gnd    :                   :         :           :                
+VCCINT                       : M12       : power  :                   : 1.2V    :           :                
+GND                          : M13       : gnd    :                   :         :           :                
+VCCINT                       : M14       : power  :                   : 1.2V    :           :                
+GND                          : M15       : gnd    :                   :         :           :                
+VCCD_PLL1                    : M16       : power  :                   : 1.2V    :           :                
+VCCA_PLL1                    : M17       : power  :                   : 1.2V    :           :                
+VCCD_PLL2                    : M18       : power  :                   : 1.2V    :           :                
+VCCA_PLL2                    : M19       : power  :                   : 1.2V    :           :                
+address[0]                   : M20       : input  : 3.3-V LVTTL       :         : 2         : N              
+write_data[3]                : M21       : input  : 3.3-V LVTTL       :         : 2         : N              
+VCCIO1                       : M22       : power  :                   : 3.3V    : 1         :                
+byte32[2]                    : N1        : output : 3.3-V LVTTL       :         : 6         : N              
+byte32[1]                    : N2        : output : 3.3-V LVTTL       :         : 6         : N              
+address[3]                   : N3        : input  : 3.3-V LVTTL       :         : 6         : N              
+address[2]                   : N4        : input  : 3.3-V LVTTL       :         : 6         : N              
+GNDA_PLL3                    : N5        : gnd    :                   :         :           :                
+GNDA_PLL3                    : N6        : gnd    :                   :         :           :                
+curr_tag1[3]                 : N7        : output : 3.3-V LVTTL       :         : 6         : N              
+curr_tag6[1]                 : N8        : output : 3.3-V LVTTL       :         : 6         : N              
+VCCPD6                       : N9        : power  :                   : 3.3V    : 6         :                
+GND                          : N10       : gnd    :                   :         :           :                
+VCCINT                       : N11       : power  :                   : 1.2V    :           :                
+GND                          : N12       : gnd    :                   :         :           :                
+VCCINT                       : N13       : power  :                   : 1.2V    :           :                
+GND                          : N14       : gnd    :                   :         :           :                
+byte53[5]                    : N15       : output : 3.3-V LVTTL       :         : 1         : N              
+DCa[2]                       : N16       : output : 3.3-V LVTTL       :         : 1         : N              
+GNDA_PLL2                    : N17       : gnd    :                   :         :           :                
+GNDA_PLL2                    : N18       : gnd    :                   :         :           :                
+address[7]                   : N19       : input  : 3.3-V LVTTL       :         : 1         : N              
+clk                          : N20       : input  : 3.3-V LVTTL       :         : 1         : N              
+byte10[2]                    : N21       : output : 3.3-V LVTTL       :         : 1         : N              
+byte41[5]                    : N22       : output : 3.3-V LVTTL       :         : 1         : N              
+GND                          : P1        : gnd    :                   :         :           :                
+byte61[3]                    : P2        : output : 3.3-V LVTTL       :         : 6         : N              
+byte21[2]                    : P3        : output : 3.3-V LVTTL       :         : 6         : N              
+VREFB6                       : P4        : power  :                   :         : 6         :                
+curr_tag5[0]                 : P5        : output : 3.3-V LVTTL       :         : 6         : N              
+byte22[2]                    : P6        : output : 3.3-V LVTTL       :         : 6         : N              
+byte01[0]                    : P7        : output : 3.3-V LVTTL       :         : 6         : N              
+byte02[0]                    : P8        : output : 3.3-V LVTTL       :         : 6         : N              
+VCCINT                       : P9        : power  :                   : 1.2V    :           :                
+VCCPD7                       : P10       : power  :                   : 3.3V    : 7         :                
+GND                          : P11       : gnd    :                   :         :           :                
+VCCINT                       : P12       : power  :                   : 1.2V    :           :                
+GND                          : P13       : gnd    :                   :         :           :                
+VCCINT                       : P14       : power  :                   : 1.2V    :           :                
+VCCPD1                       : P15       : power  :                   : 3.3V    : 1         :                
+byte30[1]                    : P16       : output : 3.3-V LVTTL       :         : 1         : N              
+byte40[0]                    : P17       : output : 3.3-V LVTTL       :         : 1         : N              
+byte50[5]                    : P18       : output : 3.3-V LVTTL       :         : 1         : N              
+addr_bus[8]                  : P19       : output : 3.3-V LVTTL       :         : 1         : N              
+byte71[4]                    : P20       : output : 3.3-V LVTTL       :         : 1         : N              
+byte61[2]                    : P21       : output : 3.3-V LVTTL       :         : 1         : N              
+GND                          : P22       : gnd    :                   :         :           :                
+byte13[0]                    : R1        : output : 3.3-V LVTTL       :         : 6         : N              
+curr_tag2[2]                 : R2        : output : 3.3-V LVTTL       :         : 6         : N              
+byte43[5]                    : R3        : output : 3.3-V LVTTL       :         : 6         : N              
+byte43[2]                    : R4        : output : 3.3-V LVTTL       :         : 6         : N              
+data_strob                   : R5        : output : 3.3-V LVTTL       :         : 6         : N              
+byte41[3]                    : R6        : output : 3.3-V LVTTL       :         : 6         : N              
+byte20[1]                    : R7        : output : 3.3-V LVTTL       :         : 6         : N              
+byte03[0]                    : R8        : output : 3.3-V LVTTL       :         : 6         : N              
+byte62[5]                    : R9        : output : 3.3-V LVTTL       :         : 7         : N              
+GND                          : R10       : gnd    :                   :         :           :                
+VCC_PLL6_OUT                 : R11       : power  :                   : 3.3V    : 10        :                
+VCCA_PLL6                    : R12       : power  :                   : 1.2V    :           :                
+VCCPD8                       : R13       : power  :                   : 3.3V    : 8         :                
+curr_tag7[2]                 : R14       : output : 3.3-V LVTTL       :         : 8         : N              
+GND*                         : R15       :        :                   :         : 8         :                
+GND*                         : R16       :        :                   :         : 1         :                
+GND*                         : R17       :        :                   :         : 1         :                
+byte62[2]                    : R18       : output : 3.3-V LVTTL       :         : 1         : N              
+curr_tag4[0]                 : R19       : output : 3.3-V LVTTL       :         : 1         : N              
+VREFB1                       : R20       : power  :                   :         : 1         :                
+byte02[1]                    : R21       : output : 3.3-V LVTTL       :         : 1         : N              
+byte62[4]                    : R22       : output : 3.3-V LVTTL       :         : 1         : N              
+byte51[0]                    : T1        : output : 3.3-V LVTTL       :         : 6         : N              
+byte52[1]                    : T2        : output : 3.3-V LVTTL       :         : 6         : N              
+GND*                         : T3        :        :                   :         : 6         :                
+byte70[4]                    : T4        : output : 3.3-V LVTTL       :         : 6         : N              
+byte43[4]                    : T5        : output : 3.3-V LVTTL       :         : 6         : N              
+byte01[5]                    : T6        : output : 3.3-V LVTTL       :         : 6         : N              
+GND*                         : T7        :        :                   :         : 7         :                
+byte53[4]                    : T8        : output : 3.3-V LVTTL       :         : 7         : N              
+byte60[2]                    : T9        : output : 3.3-V LVTTL       :         : 7         : N              
+offset[0]                    : T10       : output : 3.3-V LVTTL       :         : 7         : N              
+GNDA_PLL6                    : T11       : gnd    :                   :         :           :                
+GNDA_PLL6                    : T12       : gnd    :                   :         :           :                
+byte12[2]                    : T13       : output : 3.3-V LVTTL       :         : 8         : N              
+byte63[3]                    : T14       : output : 3.3-V LVTTL       :         : 8         : N              
+byte31[4]                    : T15       : output : 3.3-V LVTTL       :         : 8         : N              
+DCa[1]                       : T16       : output : 3.3-V LVTTL       :         : 8         : N              
+byte73[5]                    : T17       : output : 3.3-V LVTTL       :         : 1         : N              
+byte40[3]                    : T18       : output : 3.3-V LVTTL       :         : 1         : N              
+byte42[3]                    : T19       : output : 3.3-V LVTTL       :         : 1         : N              
+byte02[5]                    : T20       : output : 3.3-V LVTTL       :         : 1         : N              
+addr_bus[3]                  : T21       : output : 3.3-V LVTTL       :         : 1         : N              
+set[1]                       : T22       : output : 3.3-V LVTTL       :         : 1         : N              
+byte61[4]                    : U1        : output : 3.3-V LVTTL       :         : 6         : N              
+byte52[5]                    : U2        : output : 3.3-V LVTTL       :         : 6         : N              
+VREFB6                       : U3        : power  :                   :         : 6         :                
+GND*                         : U4        :        :                   :         : 6         :                
+byte32[3]                    : U5        : output : 3.3-V LVTTL       :         : 6         : N              
+byte23[3]                    : U6        : output : 3.3-V LVTTL       :         : 7         : N              
+curr_tag3[0]                 : U7        : output : 3.3-V LVTTL       :         : 7         : N              
+byte32[4]                    : U8        : output : 3.3-V LVTTL       :         : 7         : N              
+byte12[0]                    : U9        : output : 3.3-V LVTTL       :         : 7         : N              
+byte31[2]                    : U10       : output : 3.3-V LVTTL       :         : 7         : N              
+VCCD_PLL6                    : U11       : power  :                   : 1.2V    :           :                
+data[0]                      : U12       : output : 3.3-V LVTTL       :         : 8         : N              
+byte73[3]                    : U13       : output : 3.3-V LVTTL       :         : 8         : N              
+curr_tag5[1]                 : U14       : output : 3.3-V LVTTL       :         : 8         : N              
+curr_tag7[1]                 : U15       : output : 3.3-V LVTTL       :         : 8         : N              
+byte43[1]                    : U16       : output : 3.3-V LVTTL       :         : 8         : N              
+conf_bit6                    : U17       : output : 3.3-V LVTTL       :         : 1         : N              
+byte63[4]                    : U18       : output : 3.3-V LVTTL       :         : 1         : N              
+DCa[13]                      : U19       : output : 3.3-V LVTTL       :         : 1         : N              
+GND*                         : U20       :        :                   :         : 1         :                
+byte72[4]                    : U21       : output : 3.3-V LVTTL       :         : 1         : N              
+byte11[3]                    : U22       : output : 3.3-V LVTTL       :         : 1         : N              
+byte33[3]                    : V1        : output : 3.3-V LVTTL       :         : 6         : N              
+byte22[1]                    : V2        : output : 3.3-V LVTTL       :         : 6         : N              
+GND*                         : V3        :        :                   :         : 6         :                
+byte60[4]                    : V4        : output : 3.3-V LVTTL       :         : 6         : N              
+PORSEL                       : V5        :        :                   :         : 7         :                
+GND*                         : V6        :        :                   :         : 7         :                
+DCa[4]                       : V7        : output : 3.3-V LVTTL       :         : 7         : N              
+byte00[5]                    : V8        : output : 3.3-V LVTTL       :         : 7         : N              
+control_bus[1]               : V9        : output : 3.3-V LVTTL       :         : 10        : N              
+HIT/MISS                     : V10       : output : 3.3-V LVTTL       :         : 7         : N              
+curr_tag2[3]                 : V11       : output : 3.3-V LVTTL       :         : 8         : N              
+curr_tag6[2]                 : V12       : output : 3.3-V LVTTL       :         : 8         : N              
+curr_tag0[0]                 : V13       : output : 3.3-V LVTTL       :         : 8         : N              
+byte51[3]                    : V14       : output : 3.3-V LVTTL       :         : 8         : N              
+conf_bit3                    : V15       : output : 3.3-V LVTTL       :         : 8         : N              
+byte10[1]                    : V16       : output : 3.3-V LVTTL       :         : 8         : N              
+VCCSEL                       : V17       :        :                   :         : 8         :                
+GND*                         : V18       :        :                   :         : 1         :                
+GND*                         : V19       :        :                   :         : 1         :                
+VREFB1                       : V20       : power  :                   :         : 1         :                
+byte42[1]                    : V21       : output : 3.3-V LVTTL       :         : 1         : N              
+byte02[2]                    : V22       : output : 3.3-V LVTTL       :         : 1         : N              
+conf_bit1                    : W1        : output : 3.3-V LVTTL       :         : 6         : N              
+GND*                         : W2        :        :                   :         : 6         :                
+GND*                         : W3        :        :                   :         : 6         :                
+GND*                         : W4        :        :                   :         : 6         :                
+GND*                         : W5        :        :                   :         : 7         :                
+VREFB7                       : W6        : power  :                   :         : 7         :                
+byte23[2]                    : W7        : output : 3.3-V LVTTL       :         : 7         : N              
+VREFB7                       : W8        : power  :                   :         : 7         :                
+byte33[4]                    : W9        : output : 3.3-V LVTTL       :         : 10        : N              
+byte23[1]                    : W10       : output : 3.3-V LVTTL       :         : 7         : N              
+byte12[4]                    : W11       : output : 3.3-V LVTTL       :         : 8         : N              
+byte53[2]                    : W12       : output : 3.3-V LVTTL       :         : 8         : N              
+byte40[1]                    : W13       : output : 3.3-V LVTTL       :         : 8         : N              
+data[2]                      : W14       : output : 3.3-V LVTTL       :         : 8         : N              
+byte73[4]                    : W15       : output : 3.3-V LVTTL       :         : 8         : N              
+byte00[1]                    : W16       : output : 3.3-V LVTTL       :         : 8         : N              
+conf_bit7                    : W17       : output : 3.3-V LVTTL       :         : 8         : N              
+nCONFIG                      : W18       :        :                   :         : 8         :                
+GND*                         : W19       :        :                   :         : 1         :                
+GND*                         : W20       :        :                   :         : 1         :                
+GND*                         : W21       :        :                   :         : 1         :                
+GND*                         : W22       :        :                   :         : 1         :                
+curr_tag0[1]                 : Y1        : output : 3.3-V LVTTL       :         : 6         : N              
+GND*                         : Y2        :        :                   :         : 6         :                
+curr_tag3[2]                 : Y3        : output : 3.3-V LVTTL       :         : 7         : N              
+PLL_ENA                      : Y4        :        :                   :         : 7         :                
+byte60[0]                    : Y5        : output : 3.3-V LVTTL       :         : 7         : N              
+control_bus[0]               : Y6        : output : 3.3-V LVTTL       :         : 7         : N              
+byte51[4]                    : Y7        : output : 3.3-V LVTTL       :         : 7         : N              
+byte72[5]                    : Y8        : output : 3.3-V LVTTL       :         : 7         : N              
+addr_bus[0]                  : Y9        : output : 3.3-V LVTTL       :         : 10        : N              
+byte61[5]                    : Y10       : output : 3.3-V LVTTL       :         : 7         : N              
+addr_bus[2]                  : Y11       : output : 3.3-V LVTTL       :         : 7         : N              
+byte12[1]                    : Y12       : output : 3.3-V LVTTL       :         : 8         : N              
+curr_tag7[0]                 : Y13       : output : 3.3-V LVTTL       :         : 8         : N              
+byte41[2]                    : Y14       : output : 3.3-V LVTTL       :         : 8         : N              
+byte12[3]                    : Y15       : output : 3.3-V LVTTL       :         : 8         : N              
+byte70[2]                    : Y16       : output : 3.3-V LVTTL       :         : 8         : N              
+byte42[0]                    : Y17       : output : 3.3-V LVTTL       :         : 8         : N              
+byte20[5]                    : Y18       : output : 3.3-V LVTTL       :         : 8         : N              
+VREFB8                       : Y19       : power  :                   :         : 8         :                
+GND*                         : Y20       :        :                   :         : 8         :                
+GND*                         : Y21       :        :                   :         : 1         :                
+GND*                         : Y22       :        :                   :         : 1         :                
